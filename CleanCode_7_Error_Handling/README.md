@@ -1,6 +1,6 @@
 # Clean Code in Java #7: Error Handling
 
-Video: https://youtu.be/VIDEO_ID
+Video: https://youtu.be/EpI8INuRXYI
 
 - `before/OrderCodes.java`: how CleanPlate places an order. `placeOrder` nests three `if`s (restaurant open, dish on
   the menu, balance high enough) and returns an error code: `0`, `-1`, `-2` or `-3`. Nothing says what the codes mean,
