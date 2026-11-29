@@ -17,7 +17,7 @@ but is hard to read, then cleans it up step by step: one small change, its expla
 | 3 | Functions | [`CleanCode_3_Functions/`](CleanCode_3_Functions/) | ✅ |
 | 4 | Comments | [`CleanCode_4_Comments/`](CleanCode_4_Comments/) | ✅ |
 | 5 | Formatting | [`CleanCode_5_Formatting/`](CleanCode_5_Formatting/) | ✅ |
-| 6 | Objects and Data Structures | `CleanCode_6_Objects_And_Data_Structures/` | 🔜 |
+| 6 | Objects and Data Structures | [`CleanCode_6_Objects_And_Data_Structures/`](CleanCode_6_Objects_And_Data_Structures/) | ✅ |
 | 7 | Error Handling | `CleanCode_7_Error_Handling/` | 🔜 |
 | 8 | Boundaries | `CleanCode_8_Boundaries/` | 🔜 |
 | 9 | Unit Tests | `CleanCode_9_Unit_Tests/` | 🔜 |
