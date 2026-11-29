@@ -20,7 +20,7 @@ but is hard to read, then cleans it up step by step: one small change, its expla
 | 6 | Objects and Data Structures | [`CleanCode_6_Objects_And_Data_Structures/`](CleanCode_6_Objects_And_Data_Structures/) | ✅ |
 | 7 | Error Handling | [`CleanCode_7_Error_Handling/`](CleanCode_7_Error_Handling/) | ✅ |
 | 8 | Boundaries | [`CleanCode_8_Boundaries/`](CleanCode_8_Boundaries/) | ✅ |
-| 9 | Unit Tests | `CleanCode_9_Unit_Tests/` | 🔜 |
+| 9 | Unit Tests | [`CleanCode_9_Unit_Tests/`](CleanCode_9_Unit_Tests/) | ✅ |
 | 10 | Classes | `CleanCode_10_Classes/` | 🔜 |
 | 11 | Systems | `CleanCode_11_Systems/` | 🔜 |
 | 12 | Emergence | `CleanCode_12_Emergence/` | 🔜 |
