@@ -27,7 +27,7 @@ but is hard to read, then cleans it up step by step: one small change, its expla
 | 13 | Concurrency | [`CleanCode_13_Concurrency/`](CleanCode_13_Concurrency/) | ✅ |
 | 14 | Successive Refinement | [`CleanCode_14_Successive_Refinement/`](CleanCode_14_Successive_Refinement/) | ✅ |
 | 15 | Smells and Heuristics | [`CleanCode_15_Smells_And_Heuristics/`](CleanCode_15_Smells_And_Heuristics/) | ✅ |
-| 16 | Review & Practice Questions | — (no lab) | 🔜 |
+| 16 | Review & Practice Questions | — (no lab) | ✅ |
 
 ✅ Available · 🔜 Coming soon
 
